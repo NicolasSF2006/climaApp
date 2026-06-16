@@ -1,0 +1,55 @@
+.daily-forecast {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  align-self: stretch;
+}
+
+.forecast-card {
+  display: flex;
+  padding: 16px 8px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex: 1 0 0;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.forecast-card img {
+  width: 20%;
+}
+
+.card-weekday {
+  color: #fff;
+
+  /* Md | Medium */
+  font-family: Montserrat;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.card-date {
+  color: #fff;
+
+  /* S | Small */
+  font-family: Montserrat;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 120%; /* 15.6px */
+}
+
+.forecast-card span {
+  color: #fff;
+  text-align: center;
+
+  /* L | Large Semibold */
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
