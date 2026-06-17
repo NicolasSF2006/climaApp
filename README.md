@@ -1,42 +1,85 @@
-
-![Descricao da sua imagem](thumb-4663.png)
-
 # Climapp
 
-App de clima que consome uma API e exibe informações como temperatura e data atual, descrição do tempo, umidade, máx e min e previsão para os três próximos dias.
+![Prévia do projeto](thumb-4663.png)
 
-## 🔨 Funcionalidades do projeto
+Aplicação de clima desenvolvida com React e Vite. O projeto consome a API da HG Brasil para exibir informações climáticas em tempo real, permitindo buscar uma cidade manualmente ou carregar o clima com base na localização atual da pessoa usuária.
 
-O App permite buscar uma cidade, qualquer cidade do Brasil, e mostra a temperatura atual, exibe um ícone mostrando o tempo, descrição do clima, umidade, temperaturas máximas e mínimas e previsão para os próximos três dias. 
+## 🔨 Funcionalidades
 
-![](img4.png)
+* Busca de clima por cidade
+* Detecção de localização usando a Geolocation API do navegador
+* Exibição da temperatura atual
+* Ícone representando a condição climática
+* Descrição do clima
+* Umidade
+* Temperatura mínima e máxima
+* Horário do nascer e pôr do sol
+* Cards de previsão diária com os dados disponíveis pela API
+* Componente visual de loading durante as requisições
+* Tratamento de erros da API e de geolocalização
+* Organização da lógica em um hook customizado `useLocalWeather`
 
 ## ✔️ Técnicas e tecnologias utilizadas
 
-As técnicas e tecnologias utilizadas pra isso são:
-
-- `React`: biblioteca de interface de usuários
-- `CSS`: para estilos da aplicação
-- `Vite`: ferramenta de build do app
-- `Figma`: para prototipar o app
-- `HG Brasil`: site da API utilizada para obter informações do clima
+* `React`: biblioteca para construção da interface
+* `Vite`: ferramenta de build e desenvolvimento
+* `JavaScript`: linguagem principal da aplicação
+* `CSS`: estilização dos componentes
+* `Geolocation API`: recurso do navegador para obter latitude e longitude
+* `HG Brasil Weather API`: API utilizada para obter os dados climáticos
+* `Git e GitHub`: versionamento do projeto
+* `GitHub Pages`: deploy da aplicação
 
 ## 📁 Acesso ao projeto
 
-Você pode [acessar o código fonte do projeto inicial](https://github.com/NeiltonSeguins/4663-praticando-react-apis).
+Você pode acessar o projeto publicado pelo GitHub Pages:
 
-## 🛠️ Abrir e rodar o projeto
+[Ver projeto online](https://nicolassf2006.github.io/climaApp/)
 
-Após baixar o projeto, você pode abrir com o seu editor de código favorito. Eu gosto de usar o [Visual Studio](https://code.visualstudio.com/), então recomendo que você também o use para ficarmos na mesma página. 
+Também é possível acessar o repositório no GitHub:
 
-- **Baixe o projeto e extraia os arquivos para a pasta de sua preferência** 
-- Abra a pasta no Visual Studio Code
-- Instale as dependências usando o `npm install`
-- Rode o app com o comando `npm run dev`
-- Seu app está rodando provavelmente em `http://localhost:5173/`
+[Ver código-fonte](https://github.com/nicolassf2006/climaApp)
 
+## 🛠️ Como rodar o projeto localmente
 
-## 📚 Mais informações do curso
+Depois de clonar ou baixar o repositório, siga os passos abaixo:
 
-Gostou do projeto e quer conhecer mais? Você pode [acessar o protótipo](https://www.figma.com/community/file/1491129858344649743) com todas as telas do app. 
+```bash
+npm install
+```
 
+Crie um arquivo `.env` na raiz do projeto e adicione sua chave da API HG Brasil:
+
+```env
+VITE_WEATHER_API_KEY=sua_chave_aqui
+```
+
+Depois, rode o projeto:
+
+```bash
+npm run dev
+```
+
+O app estará disponível em:
+
+```text
+http://localhost:5173/
+```
+
+## 🚀 Deploy
+
+O deploy foi configurado com GitHub Pages e GitHub Actions. A aplicação é gerada com o comando:
+
+```bash
+npm run build
+```
+
+A variável de ambiente `VITE_WEATHER_API_KEY` deve estar configurada nos secrets do repositório para que o build publicado consiga acessar a API.
+
+## 📝 Observações
+
+A API HG Brasil pode ter limitações no plano gratuito, como limite de consultas e quantidade reduzida de previsões futuras. Por isso, a aplicação foi preparada para lidar com erros e exibir mensagens amigáveis quando os dados não estiverem disponíveis.
+
+## 📚 Créditos
+
+Projeto desenvolvido como prática de React, consumo de API, geolocalização, componentização, hooks customizados, Git/GitHub e deploy com GitHub Pages.
