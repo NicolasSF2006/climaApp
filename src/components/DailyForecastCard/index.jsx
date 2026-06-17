@@ -1,7 +1,6 @@
 import "./styles.css";
 
 export function DailyForecastCard({ forecast }) {
-  console.log("Forecasts:", forecast);
   return (
     <section className="daily-forecast">
       {forecast.map((day) => (
